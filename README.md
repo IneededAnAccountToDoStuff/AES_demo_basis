@@ -7,7 +7,7 @@ Thanks to @J-Faustus (speed competition) , I dug it out and improved it. He has 
 
 Due to its weird history, it has a number of unexplained stuff.
 
-It's currently missing other modes, but I will.
+~~It's currently missing other modes, but I will.~~ I've chosen to implement block cipher translators. THe point being that the code can be “dropped in” for other block ciphers.
 # Usage
 The module provides:
 * `AES_encrypt`: Encrypts bytes text, automatically pads
